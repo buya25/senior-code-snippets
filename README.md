@@ -1,6 +1,6 @@
-# CodeCipher
+# CipherCompile
 
-**CodeCipher** — daily problem-solving snippets by **Yabs Mullo** (@buya25), senior software engineer based in Doha / Kenya.
+**CipherCompile** (@ciphercompile) — daily problem-solving snippets by **Yabs Mullo** (@buya25), senior software engineer based in Doha / Kenya.
 
 Small, practical problems. Clear code. Honest explanations — the kind of patterns that come up in real production systems, interviews, and code reviews.
 
@@ -9,7 +9,7 @@ Small, practical problems. Clear code. Honest explanations — the kind of patte
 - GitHub: https://github.com/buya25
 - DEV: https://dev.to/buya25
 
-## How CodeCipher works
+## How CipherCompile works
 
 - A new problem-solving snippet is posted regularly.
 - Some posts are questions first: try them before the answer is published.
@@ -72,9 +72,9 @@ print(dict(grouped))
 
 Full post: [posts/python-group-by-status.md](posts/python-group-by-status.md)
 
-## About CodeCipher
+## About CipherCompile
 
-CodeCipher is the public notebook of Yabs Mullo, a senior software engineer working between Doha and Kenya: daily problem-solving in Python, async patterns, APIs, and practical engineering trade-offs.
+CipherCompile (@ciphercompile) is the public notebook of Yabs Mullo, a senior software engineer working between Doha and Kenya: daily problem-solving in Python, async patterns, APIs, and practical engineering trade-offs.
 
 - Portfolio: https://portfolio-v2-zeta-tawny-88.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/yabs-mullo/
