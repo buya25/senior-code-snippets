@@ -1,14 +1,15 @@
-# Senior Code Snippets
+# CodeCipher
 
-Daily problem-solving snippets by **Yabs Mullo**, senior software engineer based in Doha / Kenya.
+**CodeCipher** — daily problem-solving snippets by **Yabs Mullo** (@buya25), senior software engineer based in Doha / Kenya.
 
 Small, practical problems. Clear code. Honest explanations — the kind of patterns that come up in real production systems, interviews, and code reviews.
 
 - Portfolio: https://portfolio-v2-zeta-tawny-88.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/yabs-mullo/
 - GitHub: https://github.com/buya25
+- DEV: https://dev.to/buya25
 
-## How this works
+## How CodeCipher works
 
 - A new problem-solving snippet is posted regularly.
 - Some posts are questions first: try them before the answer is published.
@@ -65,20 +66,16 @@ for order in orders:
     grouped[order["status"]].append(order)
 
 print(dict(grouped))
-# {
-#   "pending": [{"id": 1, ...}, {"id": 3, ...}],
-#   "shipped": [{"id": 2, ...}],
-#   "delivered": [{"id": 4, ...}],
-# }
 ```
 
 **Why this works:** `defaultdict(list)` creates an empty list the first time a new status is seen, so there is no need for an `if status not in grouped` check or `setdefault` boilerplate. It is a single O(n) pass, preserves the order records appear within each group, and reads exactly like the intent: group these by status.
 
 Full post: [posts/python-group-by-status.md](posts/python-group-by-status.md)
 
-## About
+## About CodeCipher
 
-I am a senior software engineer working between Doha and Kenya. This repo is my public notebook for daily problem-solving: Python, async patterns, APIs, and practical engineering trade-offs.
+CodeCipher is the public notebook of Yabs Mullo, a senior software engineer working between Doha and Kenya: daily problem-solving in Python, async patterns, APIs, and practical engineering trade-offs.
 
 - Portfolio: https://portfolio-v2-zeta-tawny-88.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/yabs-mullo/
+- DEV: https://dev.to/buya25
